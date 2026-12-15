@@ -1,6 +1,12 @@
 # LangChain tools for OneFeedAPI
 
-Install the wheel from [Releases](https://github.com/onefeedapi/langchain-onefeedapi/releases) with pip. Python 3.10+ and LangChain Core 1.x.
+Install from [PyPI](https://pypi.org/project/langchain-onefeedapi/) with Python 3.10+ and LangChain Core 1.x.
+
+```sh
+python -m pip install langchain-onefeedapi==0.1.0
+```
+
+Check the price of a page of Xiaohongshu comments without an API key.
 
 ```python
 from langchain_onefeedapi import describe_social_api
