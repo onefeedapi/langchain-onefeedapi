@@ -1,4 +1,16 @@
-# LangChain tools for OneFeedAPI
+# LangChain 小红书评论工具与单次授权 · Budgeted RedNote comment tools for LangChain
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=langchain-onefeedapi&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=langchain-onefeedapi&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=langchain-onefeedapi&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=langchain-onefeedapi&utm_content=readme_en)
+
+将查价工具和已授权的请求分开绑定。先确定笔记编号和预算，再把单次读取工具交给执行步骤。翻到下一页时游标变化，应重新确认请求。
+
+Give the planner the price lookup tool. Bind the execution tool to one approved note and budget. A new cursor changes the request, so approve the next page separately.
+
+| 中文接口文档 | API reference |
+|---|---|
+| [小红书笔记评论](https://onefeedapi.com/zh/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=langchain-onefeedapi&utm_content=reference_zh) | [Xiaohongshu note comments](https://onefeedapi.com/apis/xiaohongshu/notes/comments/list/?utm_source=github&utm_medium=referral&utm_campaign=langchain-onefeedapi&utm_content=reference_en) |
 
 Install from [PyPI](https://pypi.org/project/langchain-onefeedapi/) with Python 3.10+ and LangChain Core 1.x.
 
